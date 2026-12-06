@@ -1,12 +1,12 @@
 {
-	"geode": "5.11.2",
+	"geode": "6.0.0",
 	"gd": {
-		"win": "2.2081",
-		"android": "2.2081"
+		"win": "2.2091",
+		"android": "2.2091"
 	},
 	"id": "xboxgamebar8157.the_map_rated",
 	"name": "The Map (Rated Edition)",
-	"version": "v2.1.2",
+	"version": "v2.1.3",
 	"developer": "XboxGameBar8157",
 	"description": "Rated Edition of The Map in Geometry Dash (Originally by jarvisdevil).",
 	"dependencies": {
