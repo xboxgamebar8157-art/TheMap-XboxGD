@@ -6,11 +6,17 @@
 	},
 	"id": "xboxgamebar8157.the_map_rated",
 	"name": "The Map (Rated Edition)",
-	"version": "v2.1.2",
+	"version": "v2.1.3",
 	"developer": "XboxGameBar8157",
 	"description": "Rated Edition of The Map in Geometry Dash (Originally by jarvisdevil).",
 	"dependencies": {
-		"geode.node-ids": ">=1.24.1"
+		"geode.node-ids": ">=1.23.3"
+	},
+	"incompatibilities": {
+		"jarvisdevil.the_map": {
+			"version": "*",
+			"importance": "conflicting"
+		}
 	},
 	"resources": {
 		"spritesheets": {
@@ -31,5 +37,8 @@
 	],
 	"links": {
 		"source": "https://github.com/xboxgamebar8157-art/TheMap-XboxGD"
+	},
+	"issues": {
+		"url": "https://github.com/xboxgamebar8157-art/TheMap-XboxGD/issues",
 	}
 }
