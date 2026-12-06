@@ -14,7 +14,7 @@
 	},
 	"incompatibilities": {
 		"jarvisdevil.the_map": {
-			"version": "*",
+			"version": "0.0.0",
 			"importance": "conflicting"
 		}
 	},
