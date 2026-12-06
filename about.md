@@ -1,6 +1,6 @@
 # The Map
 ## Fully Released!! (12/5/2026)
-## Updated for Geometry Dash 2.209 & Geode v6!!
+## Updated for Geometry Dash 2.2091 & Geode v6!!
 **The Map (Rated Odyssey)** is a community fork of [jarvisdevil](https://github.com)'s original mod that transforms the locked **The Map** button into a full **8-World story adventure** — now revamped with **100% RobTop-rated levels** so you can grind real Stars and Orbs while progressing!
 
 Play through 79 iconic, beginner-friendly rated classics (from Map Packs, Gauntlets, and legendary creators) such as:
