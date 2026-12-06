@@ -1,7 +1,7 @@
 # The Map
 ## Fully Released!! (12/5/2026)
 ## Updated for Geometry Dash 2.2081 & Geode v5!!
-**The Map (Rated Odyssey)** is a community fork of [jarvisdevil](https://github.com/thejarvisdevil/TheMap)'s original mod that transforms the locked **The Map** button into a full **8-World story adventure** — now revamped with **100% RobTop-rated levels** so you can grind real Stars and Orbs while progressing!
+**The Map (Rated Odyssey)** is a community fork of [jarvisdevil](https://github.com/thejarvisdevil/TheMap)'s original mod that transforms the locked **The Map** button into a full **8-World story adventure** now revamped with **100% RobTop-rated levels** so you can grind real Stars and Orbs while progressing!
 
 Play through 79 iconic, beginner-friendly rated classics (from Map Packs, Gauntlets, and legendary creators) such as:
 - Jax
@@ -29,9 +29,9 @@ Play through 79 iconic, beginner-friendly rated classics (from Map Packs, Gauntl
 - **W1 - Auto Genesis:** Auto (1 Star) — Relax and enjoy the rhythm
 - **W2 - Breeze Plains:** Easy (2 Star) — Your first real jumps
 - **W3 - Steady Path:** Normal (3 Star) — Building your timing
-- **W4 - Rising Hills:** Hard (4–5 Star) — A step up in speed
-- **W5 - Fierce Canyon:** Harder (6–7 Star) — Test your reflexes
-- **W6 - Storm Fortress:** Insane (8–9 Star) — Fast-paced challenges
+- **W4 - Rising Hills:** Hard (4/5 Star) — A step up in speed
+- **W5 - Fierce Canyon:** Harder (6/7 Star) — Test your reflexes
+- **W6 - Storm Fortress:** Insane (8/9 Star) — Fast-paced challenges
 - **W7 - Demon Gate:** Easy Demon (10 Star) — Your first Demon trials
 - **W8 - Abyssal Core:** Medium Demon (10 Star) — The final showdown *(featuring MasterGame!)*
 
