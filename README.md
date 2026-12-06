@@ -23,7 +23,7 @@ Play through 79 iconic, beginner-friendly rated classics (from Map Packs, Gauntl
 - **100% Rated Levels:** Every single level across all 8 worlds is officially rated by RobTop — no unrated levels, no secret ways, and smooth difficulty progression from **1 star Auto** up to **Medium Demon**.
 - **Strict Sequential Progression & Smart-Skip:** Beat levels in order from start to finish! Any level in the sequence that you've already beaten 100% in the past will automatically skip forward to your next unbeaten challenge.
 - **Full-World Clear Unlock:** The arrow to advance to the next World only appears once you have **100% cleared every single level** in your current World.
-- **Gauntlet-Style Path & Geode v6 Support:** Added evenly spaced path dots connecting levels, classic Main Level navigation arrows, and full compatibility with **GD 2.2091** (Windows & Android). (copy+paste in 2.2081)
+- **Gauntlet-Style Path & Geode v6 Support:** Added evenly spaced path dots connecting levels, classic Main Level navigation arrows, and full compatibility with **GD 2.2091** (Windows & Android). (ported in 2.2081)
 
 ## The 8 Worlds Progression
 - **W1 - Auto Genesis:** Auto (1 Star) — Relax and enjoy the rhythm
