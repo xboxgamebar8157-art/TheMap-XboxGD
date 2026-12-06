@@ -4,11 +4,11 @@
 		"win": "2.2091",
 		"android": "2.2091"
 	},
-	"id": "jarvisdevil.the_map",
-	"name": "The Map",
-	"version": "v2.1.3",
-	"developer": "jarvisdevil",
-	"description": "Adds my version of The Map in Geometry Dash.",
+	"id": "xboxgamebar8157.the_map_rated",
+	"name": "The Map (Rated Edition)",
+	"version": "v1.0.0",
+	"developer": "XboxGameBar8157",
+	"description": "Rated Edition of The Map in Geometry Dash (Originally by jarvisdevil).",
 	"dependencies": {
 		"geode.node-ids": ">=1.24.1"
 	},
@@ -30,7 +30,6 @@
 		"universal"
 	],
 	"links": {
-		"community": "https://discord.gg",
 		"source": "https://github.com"
 	}
 }
